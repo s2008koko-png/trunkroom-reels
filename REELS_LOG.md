@@ -7,3 +7,4 @@
 | 03 | 2026-11-13 | 年末の大掃除（使わないモノを預けて部屋すっきり） | daizawa/reel_03.mp4 | yes (media id 17871585606659281) |
 | 04 | 2026-11-20 | 趣味の道具（キャンプ・ゴルフ・スノーボード）をオフシーズンに預ける | daizawa/reel_04.mp4 | yes (media id 18128511094931851, posted 2026-12-01) |
 | 05 | 2026-11-27 | 衣替え（夏物の服・扇風機を預けてクローゼットすっきり） | daizawa/reel_05.mp4 | yes (media id 18164538415506334, posted 2026-12-02; site not read - backlog post) |
+| 06 | 2026-12-03 | スーツケースの置き場所（使わない間は預ける・旅行前にサッと取り出し） | daizawa/reel_06.mp4 | yes (media id 18117712859334336, posted 2026-12-03; site not read - stable facts only) |
