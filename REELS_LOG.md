@@ -9,3 +9,4 @@
 | 05 | 2026-11-27 | 衣替え（夏物の服・扇風機を預けてクローゼットすっきり） | daizawa/reel_05.mp4 | yes (media id 18164538415506334, posted 2026-12-02; site not read - backlog post) |
 | 06 | 2026-12-03 | スーツケースの置き場所（使わない間は預ける・旅行前にサッと取り出し） | daizawa/reel_06.mp4 | yes (media id 18117712859334336, posted 2026-12-03; site not read - stable facts only) |
 | 07 | 2026-12-04 | 防犯（防犯カメラ24時間監視・SECOM導入・ICカードキーで安心） | daizawa/reel_07.mp4 | yes (media id 18206965513343046, posted 2026-12-04; site not read - stable facts only) |
+| 08 | 2026-12-05 | 在宅ワーク（使わないモノを預けて部屋に仕事スペース・デスクを） | daizawa/reel_08.mp4 | yes (media id 18244709809316235, posted 2026-12-05; site not read - stable facts only) |
