@@ -10,3 +10,4 @@
 | 06 | 2026-12-03 | スーツケースの置き場所（使わない間は預ける・旅行前にサッと取り出し） | daizawa/reel_06.mp4 | yes (media id 18117712859334336, posted 2026-12-03; site not read - stable facts only) |
 | 07 | 2026-12-04 | 防犯（防犯カメラ24時間監視・SECOM導入・ICカードキーで安心） | daizawa/reel_07.mp4 | yes (media id 18206965513343046, posted 2026-12-04; site not read - stable facts only) |
 | 08 | 2026-12-05 | 在宅ワーク（使わないモノを預けて部屋に仕事スペース・デスクを） | daizawa/reel_08.mp4 | yes (media id 18244709809316235, posted 2026-12-05; site not read - stable facts only) |
+| 09 | 2026-12-06 | クリスマスツリー・季節の飾り（出番は年に数週間・預けて部屋すっきり） | daizawa/reel_09.mp4 | yes (media id 17982615006140847, posted 2026-12-06; site not read - stable facts only) |
