@@ -12,3 +12,4 @@
 | 08 | 2026-12-05 | 在宅ワーク（使わないモノを預けて部屋に仕事スペース・デスクを） | daizawa/reel_08.mp4 | yes (media id 18244709809316235, posted 2026-12-05; site not read - stable facts only) |
 | 09 | 2026-12-06 | クリスマスツリー・季節の飾り（出番は年に数週間・預けて部屋すっきり） | daizawa/reel_09.mp4 | yes (media id 17982615006140847, posted 2026-12-06; site not read - stable facts only) |
 | 10 | 2026-12-07 | 本・漫画（本棚からあふれた本は預ける・冷暖房と除湿機完備の屋内型） | daizawa/reel_10.mp4 | yes (media id 17974805316187189, posted 2026-12-07; site not read - stable facts only) |
+| 11 | 2026-12-08 | 部屋を広く見せる3つのコツ（床に置かない・使う頻度で分ける・たまに使うモノは預ける） | daizawa/reel_11.mp4 | yes (media id 18118938023033973, posted 2026-12-08; site not read - stable facts only) |
