@@ -14,3 +14,4 @@
 | 10 | 2026-12-07 | 本・漫画（本棚からあふれた本は預ける・冷暖房と除湿機完備の屋内型） | daizawa/reel_10.mp4 | yes (media id 17974805316187189, posted 2026-12-07; site not read - stable facts only) |
 | 11 | 2026-12-08 | 部屋を広く見せる3つのコツ（床に置かない・使う頻度で分ける・たまに使うモノは預ける） | daizawa/reel_11.mp4 | yes (media id 18118938023033973, posted 2026-12-08; site not read - stable facts only) |
 | 12 | 2026-12-09 | 24時間365日出し入れ自由（早朝でも・深夜でも・休日でも／駅徒歩30秒・ICカードキー・防犯カメラ） | daizawa/reel_12.mp4 | yes (media id 18029557643948524, posted 2026-12-09; site not read - stable facts only) |
+| 13 | 2026-12-10 | 来客用の布団（押し入れを占領・使うのは年に数回・使わない間は預ける／冷暖房と除湿機完備の屋内型） | daizawa/reel_13.mp4 | yes (media id 18161681032521299, posted 2026-12-10; site not read - stable facts only) |
