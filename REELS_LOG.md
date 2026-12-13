@@ -17,3 +17,4 @@
 | 13 | 2026-12-10 | 来客用の布団（押し入れを占領・使うのは年に数回・使わない間は預ける／冷暖房と除湿機完備の屋内型） | daizawa/reel_13.mp4 | yes (media id 18161681032521299, posted 2026-12-10; site not read - stable facts only) |
 | 14 | 2026-12-11 | 実家の片付け（年末年始の帰省・捨てるか迷う思い出の品は、いったん預けてゆっくり決める／冷暖房と除湿機完備の屋内型・SECOM） | daizawa/reel_14.mp4 | yes (media id 18111848612191566, posted 2026-12-11; site not read - stable facts only) |
 | 15 | 2026-12-12 | 駅徒歩30秒（トランクルームは近さが大事・通勤の行き帰りやお出かけ前にサッと寄れる／24時間365日・冷暖房と除湿機・防犯） | daizawa/reel_15.mp4 | yes (media id 18193489498418143, posted 2026-12-12; site not read - stable facts only) |
+| 16 | 2026-12-13 | 楽器（弾かなくなったギター・キーボード・アンプは使わない間預ける／冷暖房と除湿機完備の屋内型・駅徒歩30秒・24時間365日） | daizawa/reel_16.mp4 | yes (media id 18418290580090868, posted 2026-12-13; site not read - stable facts only) |
